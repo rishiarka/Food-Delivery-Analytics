@@ -73,8 +73,7 @@ Food-Delivery-Analytics/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd Food-Delivery-Analytics
+git clone https://github.com/rishiarka/Food-Delivery-Analytics.git
 ```
 
 ### 2. Create a virtual environment
