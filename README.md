@@ -62,10 +62,11 @@ The CSV dataset is not included in this repository. Place your dataset in your l
 
 ```text
 Food-Delivery-Analytics/
-│
 ├── app.py
 ├── mongodb_connection.py
-└── README.md
+├── requirements.txt
+├── README.md
+└── .gitignore
 ```
 
 ## How to Run the Project
